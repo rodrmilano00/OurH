@@ -27,6 +27,7 @@ export const MONTHS = (DATA_OK ? SCRAPBOOK.months : [])
       letter: m.letter || "",
       song: m.song || null,
       theme: m.theme || null,
+      reveal: m.reveal || null,
       manualLock: Boolean(m.locked),
       photos: Array.isArray(m.photos) ? m.photos : [],
       date,

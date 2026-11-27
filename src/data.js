@@ -166,12 +166,52 @@ PD. goated mes respect respect`,
 
     {
       number: 3,
-      locked: true,
-      title: 'El mes de improvisar',
-      place: 'Viaje corto',
-      letter: `Nos alejamos un poco de casa, que fue exactamente lo que necesitábamos.
+      locked: false,
+      title: 'claro...',
+      place: '30 de noviembre de 2026',
+      theme: 'smiths',
+      song: {
+        title: 'There Is a Light That Never Goes Out',
+        artist: 'The Smiths',
+        album: 'The Queen Is Dead',
+        year: 1986,
+        cover: 'assets/covers/the-queen-is-dead.jpg',
+        src: 'audio/there-is-a-light.mp3',
+      },
+      // Al tocar "Leer más" la pestaña cambia a la canción de ella.
+      // Edita artist con su nombre cuando quieras firmarla.
+      reveal: {
+        cta: 'Leer más',
+        title: 'claro como tus ojos',
+        theme: 'azul',
+        song: {
+          title: 'Azul Claro',
+          artist: 'No Podemos Hacer Nathan',
+          album: 'Vibrart 2027',
+          year: 2027,
+          cover: 'assets/covers/azul-claro.jpg',
+          src: 'audio/azul-claro.mp3',
+        },
+      },
+      letter: `Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, para probar cómo queda la carta de este mes.
 
-Volvimos con más fotos de las previstas y con la certeza de que podemos con cualquier plan improvisado. Este mes no tuvo nada especial y, por eso, me gustó más que ninguno.`,
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Texto de relleno para ver el pinzado de la carta y dónde cae el botón de leer más.
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Último párrafo de prueba: aquí debería terminar la carta y justo debajo aparece el botón que cambia la identidad del capítulo.
+
+Párrafo extra de relleno para que la carta se pinche y se vea el corte con el degradado. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+
+Otro párrafo más de prueba, porque cuanto más larga la carta mejor se prueba el pinzado. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+Cierre de la carta de relleno: si ves este texto entero, la pinza funcionó; si no, toca "Leer la carta completa".
+
+Párrafo adicional de relleno para asegurar el pinzado. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim.
+
+Uno más para la prueba: quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit.
+
+Y el verdadero cierre: este párrafo debería quedar oculto tras la pinza hasta tocar "Leer la carta completa", y debajo de todo vive el botón que revela la canción de verdad.`,
       photos: [
         {
           src: 'assets/photos/photo-03.svg',
@@ -187,6 +227,21 @@ Volvimos con más fotos de las previstas y con la certeza de que podemos con cua
           src: 'assets/photos/photo-01.svg',
           alt: 'Marcador de la tercera foto del mes 3, pendiente de sustituir por vuestra imagen.',
           caption: 'La vuelta, de noche',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la cuarta foto del mes 3, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 3, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la sexta foto del mes 3, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
         },
       ],
     },
@@ -209,6 +264,26 @@ La foto del final es del domingo en que por fin paramos. La elegí como cierre p
           src: 'assets/photos/photo-05.svg',
           alt: 'Marcador de la segunda foto del mes 4, pendiente de sustituir por vuestra imagen.',
           caption: 'El cumpleaños, dos días tarde',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la tercera foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la cuarta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la quinta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la sexta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
         },
       ],
     },
@@ -242,6 +317,16 @@ Llevamos {meses} meses y este es el primero en el que no eché de menos nada de 
           alt: 'Marcador de la cuarta foto del mes 5, pendiente de sustituir por vuestra imagen.',
           caption: 'Sin ninguna intención de salir',
         },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la quinta foto del mes 5, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la sexta foto del mes 5, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -269,6 +354,21 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
           alt: 'Marcador de la tercera foto del mes 6, pendiente de sustituir por vuestra imagen.',
           caption: 'Medio año, por fin',
         },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la cuarta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la sexta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -284,6 +384,31 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
           alt: 'Marcador de la primera foto del mes 7, pendiente de sustituir por vuestra imagen.',
           caption: 'Foto pendiente',
         },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la segunda foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la tercera foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la cuarta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la sexta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -293,7 +418,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Un mes sin fotos, a propósito',
       place: 'Por decidir',
       letter: `Este capítulo no tiene galería todavía. Cuando lo escribas, añade las fotos en el array "photos" y aparecerán solas.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la primera foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la segunda foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la tercera foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la cuarta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la quinta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la sexta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -302,7 +458,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la primera foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la segunda foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la tercera foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la cuarta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la quinta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la sexta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -311,7 +498,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la primera foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la segunda foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la tercera foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la cuarta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la quinta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la sexta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -320,7 +538,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la primera foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la segunda foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la tercera foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la cuarta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la quinta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la sexta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -329,7 +578,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la primera foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la segunda foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la tercera foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la cuarta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la sexta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
   ],
 };

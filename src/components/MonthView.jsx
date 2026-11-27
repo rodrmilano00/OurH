@@ -5,6 +5,7 @@ import Letter from "./Letter.jsx";
 import Gallery from "./Gallery.jsx";
 import Countdown from "./Countdown.jsx";
 import Smoke from "./Smoke.jsx";
+import Field from "./Field.jsx";
 import { IconArrowLeft, IconArrowRight } from "./icons.jsx";
 
 export default function MonthView({
@@ -22,6 +23,9 @@ export default function MonthView({
     () => months[active]?.unlocked
   );
   const [swapping, setSwapping] = useState(false);
+  /* "Leer más": revela la identidad/canción real del mes (mes 3) */
+  const [revealed, setRevealed] = useState(false);
+  useEffect(() => setRevealed(false), [shown]);
 
   /* Cambio de capítulo (o apertura del candado): fundido de 150 ms
      antes de pintar el contenido nuevo. */
@@ -45,38 +49,81 @@ export default function MonthView({
   const shownMonth = months[shown];
   const prev = shown > 0 ? months[shown - 1] : null;
   const next = shown < months.length - 1 ? months[shown + 1] : null;
+  const reveal = revealed ? shownMonth?.reveal : null;
+  const viewTheme = reveal?.theme || shownMonth?.theme;
+  const viewMonth =
+    reveal && shownMonth
+      ? {
+          ...shownMonth,
+          theme: viewTheme,
+          title: reveal.title || shownMonth.title,
+          song: reveal.song || shownMonth.song,
+        }
+      : shownMonth;
+
+  /* Al revelar, el tema del marco (header/pie) cambia con la pestaña */
+  useEffect(() => {
+    if (!revealed || !viewTheme) return;
+    document.body.setAttribute("data-theme", viewTheme);
+  }, [revealed, viewTheme]);
 
   return (
     <section
       className={
-        "view month-view" +
-        (shownMonth?.theme ? ` month-view--${shownMonth.theme}` : "")
+        "view month-view" + (viewTheme ? ` month-view--${viewTheme}` : "")
       }
       id="view-month"
       aria-labelledby="card-title"
       hidden={hidden}
     >
-      {shownMonth?.theme === "bocanada" && (
-        <Smoke reduceMotion={reduceMotion} />
+      {viewTheme === "bocanada" && <Smoke reduceMotion={reduceMotion} />}
+      {viewTheme === "azul" && !hidden && (
+        <Field reduceMotion={reduceMotion} />
       )}
       <div className="wrap">
         <article
           className={
             "month" +
-            (shownMonth?.theme ? ` month--${shownMonth.theme}` : "") +
+            (viewTheme ? ` month--${viewTheme}` : "") +
             (swapping ? " is-out" : "")
           }
           id="month-card"
           data-month={shown}
         >
-          {shownMonth &&
-            (shownMonth.unlocked ? (
+          {viewMonth &&
+            (viewMonth.unlocked ? (
               <>
-                <MonthMasthead month={shownMonth} />
+                <MonthMasthead month={viewMonth} />
                 <div className="month__rule" aria-hidden="true"></div>
                 <Letter
-                  key={shownMonth.index}
-                  text={fill(shownMonth.letter, shownMonth)}
+                  key={viewMonth.index + "-" + (revealed ? "r" : "s")}
+                  text={fill(viewMonth.letter, viewMonth)}
+                  clamp={!shownMonth?.reveal || revealed}
+                  footer={
+                    shownMonth?.reveal && !revealed ? (
+                      <div className="revealcta">
+                        <button
+                          className="ghostbtn revealcta__btn"
+                          type="button"
+                          onClick={() => {
+                            /* El giro de identidad usa el mismo fundido
+                               del cambio de capítulo */
+                            if (reduceMotion) {
+                              setRevealed(true);
+                              return;
+                            }
+                            setSwapping(true);
+                            setTimeout(() => {
+                              setRevealed(true);
+                              setSwapping(false);
+                            }, 150);
+                          }}
+                        >
+                          <span>{shownMonth.reveal.cta || "Leer más"}</span>
+                        </button>
+                      </div>
+                    ) : null
+                  }
                 />
                 <Gallery
                   month={shownMonth}
