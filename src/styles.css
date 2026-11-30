@@ -3267,6 +3267,7 @@ body[data-theme="smiths"] .foot__hint {
   position: relative;
   padding: clamp(var(--sp-6), 4vw, var(--sp-9));
   background-color: rgba(13, 17, 40, 0.72);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
   backdrop-filter: blur(14px) saturate(140%);
   border: 1px solid var(--azul-line);
   box-shadow: 0 0 0 1px rgba(6, 8, 22, 0.4),
@@ -3448,6 +3449,7 @@ body[data-theme="smiths"] .foot__hint {
   max-width: none;
   padding: clamp(var(--sp-5), 3.5vw, var(--sp-8));
   background-color: rgba(168, 201, 255, 0.06);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
   backdrop-filter: blur(12px) saturate(150%);
   border: 1px solid var(--azul-line);
   border-top: 1px solid rgba(214, 230, 255, 0.5);
@@ -3734,6 +3736,24 @@ body[data-theme="azul"] .foot__hint {
 @media (prefers-reduced-motion: no-preference) and (max-width: 767px) {
   .month--azul .player:not(.is-playing) .player__disc {
     animation: vinyl-nudge 3s var(--ease) infinite;
+  }
+}
+
+/* En pantallas táctiles (iOS sobre todo), el backdrop-filter sobre el
+   video fijo + overflow: clip de la sección hace que Safari no pinte
+   la tarjeta — queda hueca aunque los botones respondan. En táctil el
+   vidrio pasa a fondo casi sólido, sin blur. */
+@media (hover: none), (max-width: 767px) {
+  .month--azul {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background-color: rgba(12, 15, 38, 0.88);
+  }
+
+  .month--azul .letter {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background-color: rgba(140, 175, 245, 0.12);
   }
 }
 
