@@ -192,56 +192,55 @@ PD. goated mes respect respect`,
           cover: 'assets/covers/azul-claro.jpg',
           src: 'audio/azul-claro.mp3',
         },
+        letter: `Obviamente iba a escoger esta canción para este mes, por si creías lo contrario. Definitivamente, mi noviembre a tu lado ha sido como esta canción. Pero, ¿por qué?
+
+Dicen que hacer música es una de las formas más puras de valentía, porque significa agarrar algo que nadie más puede ver —desde un pensamiento, nuestros miedos, lo que no nos deja dormir, hasta lo más bonito—, agarrar todo eso y darle forma para que el mundo entero lo escuche. Y eso fue lo que hiciste, y más.
+
+Estar contigo en el carro escuchando los primeros ensayos, viendo cómo te ayudaba y te echaba porras para que te saliera todo bien, acompañar a toda la banda antes de ir a ensayar, escucharte desde el búnker y, sobre todo, ver el resultado final son momentos que guardaré por siempre en mi corazón. Cada vez que escucho la canción —y créeme, lo he hecho muchas veces mientras desarrollo esta pestaña— no solo oigo las guitarras, ni el bassline, ni el coro: te veo a ti en tu estado más puro. Estar viéndote mientras juntos hacíamos lo que nos apasiona a cada quien por nuestro lado, juntos, es el mejor sentimiento que cualquier ser humano puede vivir.
+
+Lo repito y siempre lo seguiré haciendo: eres la persona más creativa que conozco, porque tienes un superpoder que pocos poseen —tomas la vulnerabilidad y la conviertes en arte. Tuviste el valor de poner tu corazón en una melodía y convertir un momento de duda en una explosión de energía que hace vibrar a cualquiera que la escuche, y tus fans en Vibrart no me dejarán mentir.
+
+Así viví este mes a tu lado: con la fascinación de que una canción con tanta energía y potencia tenga un nombre tan tranquilo como Azul Claro. Pero cuando te veo, me doy cuenta de que eres exactamente ese contraste. Tienes la fuerza suficiente como para adueñarte de los escenarios con cada cuerda que tocas, pero al mismo tiempo basta con mirar lo claros que son tus ojos para encontrar paz, luz y respuestas a cualquier duda que se me haga presente.
+
+Honestamente, me duele en el alma todas las dificultades que estás enfrentando. Dormir con el enemigo es un sentimiento que definitivamente no es un juego, y es un ruido que juega con tu mente muy a menudo. Sin embargo, quiero que tomes en cuenta algo tan claro como lo es el color de tus ojos: pase lo que pase, me suceda lo que me suceda, yo estaré aquí para ti, siempre. Cuando tus días se pongan grises y oscuros, intentaré —aunque sea con un encendedor y una vela— iluminarlos para ti. Sería lo justo: si ya eres un rayito de sol para mi vida, yo también lo seré para ti. Lo que tengo contigo es lo más emocionante del mundo.
+
+Ver cómo creas, cómo sientes, cómo sigues adelante y transformas todo lo que tocas en algo extraordinario me inspira todos los días. Todo lo que haces me impulsa a ser mejor, a no rendirme como tú y a ver la vida con la misma valentía. Gracias de verdad por compartir tu talento, tu mente tan brillante e inteligente y tu hermoso corazón conmigo. Si tu canción pide tener valor para confesar el amor, aquí está mi propuesta: en buenas, en malas y en medio de cualquier huracán y tormenta, siempre voy a elegirte a ti.
+
+Te amo.`,
       },
-      letter: `Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, para probar cómo queda la carta de este mes.
+      letter: `Esta canción, desde la letra hasta el instrumental, transmite nostalgia. Para mí, este mes en específico se ha sentido más largo que los demás, y lleno de sentimientos, fuertes y emocionantes a la vez. Parte de lo que transmite la canción es eso, y mucho más.
 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Texto de relleno para ver el pinzado de la carta y dónde cae el botón de leer más.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Último párrafo de prueba: aquí debería terminar la carta y justo debajo aparece el botón que cambia la identidad del capítulo.
-
-Párrafo extra de relleno para que la carta se pinche y se vea el corte con el degradado. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
-
-Otro párrafo más de prueba, porque cuanto más larga la carta mejor se prueba el pinzado. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-Cierre de la carta de relleno: si ves este texto entero, la pinza funcionó; si no, toca "Leer la carta completa".
-
-Párrafo adicional de relleno para asegurar el pinzado. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim.
-
-Uno más para la prueba: quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit.
-
-Y el verdadero cierre: este párrafo debería quedar oculto tras la pinza hasta tocar "Leer la carta completa", y debajo de todo vive el botón que revela la canción de verdad.`,
+Tú me transmites todo lo que engloba la canción, desde el dinamismo hasta el ritmo.`,
       photos: [
         {
-          src: 'assets/photos/photo-03.svg',
-          alt: 'Marcador de la primera foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Puerto de salida',
+          src: 'assets/photos/mes-03/foto-01.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'Gracias por estar conmigo en la cabina',
         },
         {
-          src: 'assets/photos/photo-06.svg',
-          alt: 'Marcador de la segunda foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Comida improvisada',
+          src: 'assets/photos/mes-03/foto-02.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'Genuinamente de mis fotos tuyas favoritas',
         },
         {
-          src: 'assets/photos/photo-01.svg',
-          alt: 'Marcador de la tercera foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'La vuelta, de noche',
+          src: 'assets/photos/mes-03/foto-03.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'baby coca',
         },
         {
-          src: 'assets/photos/photo-02.svg',
-          alt: 'Marcador de la cuarta foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 4',
+          src: 'assets/photos/mes-03/foto-04.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'husbands arguing que el niño se sacó 70 en mate',
         },
         {
-          src: 'assets/photos/photo-04.svg',
-          alt: 'Marcador de la quinta foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 5',
+          src: 'assets/photos/mes-03/foto-05.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'kbap q rico',
         },
         {
-          src: 'assets/photos/photo-05.svg',
-          alt: 'Marcador de la sexta foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 6',
+          src: 'assets/photos/mes-03/foto-06.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'not knowing que el pinche boba iba a estar bien empalagoso',
         },
       ],
     },

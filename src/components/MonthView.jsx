@@ -25,7 +25,9 @@ export default function MonthView({
   const [swapping, setSwapping] = useState(false);
   /* "Leer más": revela la identidad/canción real del mes (mes 3) */
   const [revealed, setRevealed] = useState(false);
-  useEffect(() => setRevealed(false), [shown]);
+  /* El reveal también se resetea al ocultarse la vista: al volver,
+     el mes arranca otra vez en su identidad base (smiths) */
+  useEffect(() => setRevealed(false), [shown, hidden]);
 
   /* Cambio de capítulo (o apertura del candado): fundido de 150 ms
      antes de pintar el contenido nuevo. */
@@ -58,6 +60,7 @@ export default function MonthView({
           theme: viewTheme,
           title: reveal.title || shownMonth.title,
           song: reveal.song || shownMonth.song,
+          letter: reveal.letter || shownMonth.letter,
         }
       : shownMonth;
 
