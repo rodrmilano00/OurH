@@ -9,22 +9,30 @@ function toParagraphs(text) {
     .filter(Boolean);
 }
 
-export default function Letter({ text }) {
+export default function Letter({ text, footer, clamp = true }) {
   const bodyRef = useRef(null);
   const [expanded, setExpanded] = useState(false);
   const [needsClamp, setNeedsClamp] = useState(true);
 
   const blocks = useMemo(() => toParagraphs(text), [text]);
 
-  /* Se monta ya con la pinza puesta; si la carta cabe, se quita. */
+  /* Se monta ya con la pinza puesta; si la carta cabe, se quita.
+     Si la sección está oculta (hidden) la medida da 0 — se ignora y
+     el ResizeObserver re-mide cuando el capítulo se hace visible. */
   useLayoutEffect(() => {
     const body = bodyRef.current;
-    if (body && body.scrollHeight - body.clientHeight <= 4) {
-      setNeedsClamp(false);
-    }
-  }, []);
+    if (!body) return;
+    const measure = () => {
+      if (body.clientHeight === 0) return;
+      setNeedsClamp(body.scrollHeight - body.clientHeight > 4);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(body);
+    return () => ro.disconnect();
+  }, [text]);
 
-  const clamped = needsClamp && !expanded;
+  const clamped = clamp && needsClamp && !expanded;
 
   return (
     <section className="letter" aria-label="Carta de este mes">
@@ -53,12 +61,13 @@ export default function Letter({ text }) {
         type="button"
         aria-expanded={expanded ? "true" : "false"}
         aria-controls="letter-body"
-        hidden={!needsClamp}
+        hidden={!needsClamp || !clamp}
         onClick={() => setExpanded((v) => !v)}
       >
         <span>{expanded ? "Cerrar la carta" : "Leer la carta completa"}</span>
         <IconChevron />
       </button>
+      {footer}
     </section>
   );
 }

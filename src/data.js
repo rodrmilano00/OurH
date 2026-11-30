@@ -166,27 +166,81 @@ PD. goated mes respect respect`,
 
     {
       number: 3,
-      locked: true,
-      title: 'El mes de improvisar',
-      place: 'Viaje corto',
-      letter: `Nos alejamos un poco de casa, que fue exactamente lo que necesitábamos.
+      locked: false,
+      title: 'claro...',
+      place: '30 de noviembre de 2026',
+      theme: 'smiths',
+      song: {
+        title: 'There Is a Light That Never Goes Out',
+        artist: 'The Smiths',
+        album: 'The Queen Is Dead',
+        year: 1986,
+        cover: 'assets/covers/the-queen-is-dead.jpg',
+        src: 'audio/there-is-a-light.mp3',
+      },
+      // Al tocar "Leer más" la pestaña cambia a la canción de ella.
+      // Edita artist con su nombre cuando quieras firmarla.
+      reveal: {
+        cta: 'Leer más',
+        title: 'claro como tus ojos',
+        theme: 'azul',
+        song: {
+          title: 'Azul Claro',
+          artist: 'No Podemos Hacer Nathan',
+          album: 'Vibrart 2027',
+          year: 2027,
+          cover: 'assets/covers/azul-claro.jpg',
+          src: 'audio/azul-claro.mp3',
+        },
+        letter: `Obviamente iba a escoger esta canción para este mes, por si creías lo contrario. Definitivamente, mi noviembre a tu lado ha sido como esta canción. Pero, ¿por qué?
 
-Volvimos con más fotos de las previstas y con la certeza de que podemos con cualquier plan improvisado. Este mes no tuvo nada especial y, por eso, me gustó más que ninguno.`,
+Dicen que hacer música es una de las formas más puras de valentía, porque significa agarrar algo que nadie más puede ver —desde un pensamiento, nuestros miedos, lo que no nos deja dormir, hasta lo más bonito—, agarrar todo eso y darle forma para que el mundo entero lo escuche. Y eso fue lo que hiciste, y más.
+
+Estar contigo en el carro escuchando los primeros ensayos, viendo cómo te ayudaba y te echaba porras para que te saliera todo bien, acompañar a toda la banda antes de ir a ensayar, escucharte desde el búnker y, sobre todo, ver el resultado final son momentos que guardaré por siempre en mi corazón. Cada vez que escucho la canción —y créeme, lo he hecho muchas veces mientras desarrollo esta pestaña— no solo oigo las guitarras, ni el bassline, ni el coro: te veo a ti en tu estado más puro. Estar viéndote mientras juntos hacíamos lo que nos apasiona a cada quien por nuestro lado, juntos, es el mejor sentimiento que cualquier ser humano puede vivir.
+
+Lo repito y siempre lo seguiré haciendo: eres la persona más creativa que conozco, porque tienes un superpoder que pocos poseen —tomas la vulnerabilidad y la conviertes en arte. Tuviste el valor de poner tu corazón en una melodía y convertir un momento de duda en una explosión de energía que hace vibrar a cualquiera que la escuche, y tus fans en Vibrart no me dejarán mentir.
+
+Así viví este mes a tu lado: con la fascinación de que una canción con tanta energía y potencia tenga un nombre tan tranquilo como Azul Claro. Pero cuando te veo, me doy cuenta de que eres exactamente ese contraste. Tienes la fuerza suficiente como para adueñarte de los escenarios con cada cuerda que tocas, pero al mismo tiempo basta con mirar lo claros que son tus ojos para encontrar paz, luz y respuestas a cualquier duda que se me haga presente.
+
+Honestamente, me duele en el alma todas las dificultades que estás enfrentando. Dormir con el enemigo es un sentimiento que definitivamente no es un juego, y es un ruido que juega con tu mente muy a menudo. Sin embargo, quiero que tomes en cuenta algo tan claro como lo es el color de tus ojos: pase lo que pase, me suceda lo que me suceda, yo estaré aquí para ti, siempre. Cuando tus días se pongan grises y oscuros, intentaré —aunque sea con un encendedor y una vela— iluminarlos para ti. Sería lo justo: si ya eres un rayito de sol para mi vida, yo también lo seré para ti. Lo que tengo contigo es lo más emocionante del mundo.
+
+Ver cómo creas, cómo sientes, cómo sigues adelante y transformas todo lo que tocas en algo extraordinario me inspira todos los días. Todo lo que haces me impulsa a ser mejor, a no rendirme como tú y a ver la vida con la misma valentía. Gracias de verdad por compartir tu talento, tu mente tan brillante e inteligente y tu hermoso corazón conmigo. Si tu canción pide tener valor para confesar el amor, aquí está mi propuesta: en buenas, en malas y en medio de cualquier huracán y tormenta, siempre voy a elegirte a ti.
+
+Te amo.`,
+      },
+      letter: `Esta canción, desde la letra hasta el instrumental, transmite nostalgia. Para mí, este mes en específico se ha sentido más largo que los demás, y lleno de sentimientos, fuertes y emocionantes a la vez. Parte de lo que transmite la canción es eso, y mucho más.
+
+Tú me transmites todo lo que engloba la canción, desde el dinamismo hasta el ritmo.`,
       photos: [
         {
-          src: 'assets/photos/photo-03.svg',
-          alt: 'Marcador de la primera foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Puerto de salida',
+          src: 'assets/photos/mes-03/foto-01.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'Gracias por estar conmigo en la cabina',
         },
         {
-          src: 'assets/photos/photo-06.svg',
-          alt: 'Marcador de la segunda foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'Comida improvisada',
+          src: 'assets/photos/mes-03/foto-02.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'Genuinamente de mis fotos tuyas favoritas',
         },
         {
-          src: 'assets/photos/photo-01.svg',
-          alt: 'Marcador de la tercera foto del mes 3, pendiente de sustituir por vuestra imagen.',
-          caption: 'La vuelta, de noche',
+          src: 'assets/photos/mes-03/foto-03.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'baby coca',
+        },
+        {
+          src: 'assets/photos/mes-03/foto-04.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'husbands arguing que el niño se sacó 70 en mate',
+        },
+        {
+          src: 'assets/photos/mes-03/foto-05.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'kbap q rico',
+        },
+        {
+          src: 'assets/photos/mes-03/foto-06.jpg',
+          alt: 'Foto del mes 3.',
+          caption: 'not knowing que el pinche boba iba a estar bien empalagoso',
         },
       ],
     },
@@ -209,6 +263,26 @@ La foto del final es del domingo en que por fin paramos. La elegí como cierre p
           src: 'assets/photos/photo-05.svg',
           alt: 'Marcador de la segunda foto del mes 4, pendiente de sustituir por vuestra imagen.',
           caption: 'El cumpleaños, dos días tarde',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la tercera foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la cuarta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la quinta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la sexta foto del mes 4, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
         },
       ],
     },
@@ -242,6 +316,16 @@ Llevamos {meses} meses y este es el primero en el que no eché de menos nada de 
           alt: 'Marcador de la cuarta foto del mes 5, pendiente de sustituir por vuestra imagen.',
           caption: 'Sin ninguna intención de salir',
         },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la quinta foto del mes 5, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la sexta foto del mes 5, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -269,6 +353,21 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
           alt: 'Marcador de la tercera foto del mes 6, pendiente de sustituir por vuestra imagen.',
           caption: 'Medio año, por fin',
         },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la cuarta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la sexta foto del mes 6, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -284,6 +383,31 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
           alt: 'Marcador de la primera foto del mes 7, pendiente de sustituir por vuestra imagen.',
           caption: 'Foto pendiente',
         },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la segunda foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la tercera foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la cuarta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la sexta foto del mes 7, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
       ],
     },
 
@@ -293,7 +417,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Un mes sin fotos, a propósito',
       place: 'Por decidir',
       letter: `Este capítulo no tiene galería todavía. Cuando lo escribas, añade las fotos en el array "photos" y aparecerán solas.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la primera foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la segunda foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la tercera foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la cuarta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la quinta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la sexta foto del mes 8, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -302,7 +457,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la primera foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la segunda foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la tercera foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la cuarta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la quinta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la sexta foto del mes 9, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -311,7 +497,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la primera foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la segunda foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la tercera foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la cuarta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-01.svg',
+          alt: 'Marcador de la quinta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-02.svg',
+          alt: 'Marcador de la sexta foto del mes 10, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -320,7 +537,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la primera foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la segunda foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la tercera foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la cuarta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la quinta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la sexta foto del mes 11, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
 
     {
@@ -329,7 +577,38 @@ He puesto la fecha a propósito: {fecha}. Quiero que dentro de un año aparezca 
       title: 'Capítulo por escribir',
       place: 'Por decidir',
       letter: `Este capítulo todavía no está escrito.`,
-      photos: [],
+      photos: [
+        {
+          src: 'assets/photos/photo-08.svg',
+          alt: 'Marcador de la primera foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 1',
+        },
+        {
+          src: 'assets/photos/photo-07.svg',
+          alt: 'Marcador de la segunda foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 2',
+        },
+        {
+          src: 'assets/photos/photo-06.svg',
+          alt: 'Marcador de la tercera foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 3',
+        },
+        {
+          src: 'assets/photos/photo-05.svg',
+          alt: 'Marcador de la cuarta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 4',
+        },
+        {
+          src: 'assets/photos/photo-04.svg',
+          alt: 'Marcador de la quinta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 5',
+        },
+        {
+          src: 'assets/photos/photo-03.svg',
+          alt: 'Marcador de la sexta foto del mes 12, pendiente de sustituir por vuestra imagen.',
+          caption: 'Foto 6',
+        },
+      ],
     },
   ],
 };
