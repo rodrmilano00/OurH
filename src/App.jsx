@@ -108,26 +108,6 @@ function Scrapbook() {
     document.body.setAttribute("data-view", view);
   }, [view]);
 
-  // TEMP sonda de overflow
-  useEffect(() => {
-    if (!window.location.search.includes("probe")) return;
-    const t = setTimeout(() => {
-      const w = document.documentElement.clientWidth;
-      const bad = [];
-      document.querySelectorAll("body *").forEach((el) => {
-        const r = el.getBoundingClientRect();
-        if (r.width && r.right > w + 2) {
-          const cls = el.getAttribute("class") || "";
-          bad.push(
-            `${el.tagName}.${cls.split(" ")[0]}:w${Math.round(r.width)}:x${Math.round(r.left)}`
-          );
-        }
-      });
-      document.title = `VW${w}|${bad.slice(0, 25).join("|")}`;
-    }, 1800);
-    return () => clearTimeout(t);
-  }, []);
-
   const activeTheme = view === "month" ? months[active]?.theme : null;
   useEffect(() => {
     if (activeTheme) {
