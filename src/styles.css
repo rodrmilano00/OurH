@@ -3879,6 +3879,16 @@ body[data-theme="azul"] .foot__hint {
   );
 }
 
+/* La nevada del capítulo: canvas fijo por encima de la tarjeta
+   (los copos pasan por delante, como nieve de verdad) y por
+   debajo del header y el lightbox */
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
 /* Nieve en dientes que cuelga del borde verde */
 .month--sprite .masthead::after {
   content: "";
