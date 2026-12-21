@@ -97,6 +97,54 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Baloo 2";
+  src: url("./assets/fonts/Baloo2-700.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Baloo 2";
+  src: url("./assets/fonts/Baloo2-800.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./assets/fonts/BebasNeue-400.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/Nunito-400.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/Nunito-600.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("./assets/fonts/Nunito-700.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 /* -------------------------------------------------------------
    1. Tokens
    ------------------------------------------------------------- */
@@ -3760,6 +3808,535 @@ body[data-theme="azul"] .foot__hint {
 @media (max-width: 479px) {
   .month--azul {
     padding: var(--sp-5);
+  }
+}
+
+/* -------------------------------------------------------------
+   theme: sprite — Sprite Winter Spiced Cranberry (lata edición
+   invierno): mitad superior verde Sprite con borde nevado en
+   festón, mitad inferior cranberry sobre el magenta de lunares
+   del empaque. Baloo 2 hace de wordmark y Bebas Neue condensada
+   de rótulos — como el "WINTER SPICED CRANBERRY" de la lata.
+   ------------------------------------------------------------- */
+
+/* El backdrop de la caja: magenta con estrellas de cuatro puntas
+   más oscuras, escalonadas como el motivo del empaque */
+.month-view--sprite {
+  position: relative;
+  overflow: clip;
+  background-color: #a50e42;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 15 C55 38 62 45 85 50 C62 55 55 62 50 85 C45 62 38 55 15 50 C38 45 45 38 50 15 Z' fill='%23540420' fill-opacity='0.6'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 15 C55 38 62 45 85 50 C62 55 55 62 50 85 C45 62 38 55 15 50 C38 45 45 38 50 15 Z' fill='%23540420' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-size: 76px 76px;
+  background-position: 0 0, 38px 38px;
+}
+
+/* La lata: cuerpo cranberry con la trama de círculos festoneados
+   del diseño, apenas insinuada */
+.month--sprite {
+  --spr-green: #0e9c47;
+  --spr-green-hi: #35d873;
+  --spr-green-lo: #06632d;
+  --spr-cran: #8f0c38;
+  --spr-cran-lo: #4e051d;
+  --spr-foam: #ffffff;
+  --spr-mint: #b9ffdd;
+  --spr-pink: #ffb9d2;
+  --spr-pink-dim: #c2688e;
+  --spr-line: rgba(255, 255, 255, 0.34);
+  --spr-pad: clamp(var(--sp-6), 4vw, var(--sp-9));
+  position: relative;
+  padding: var(--spr-pad);
+  background-color: var(--spr-cran);
+  background-image: radial-gradient(
+      circle at 50% -20%,
+      rgba(255, 255, 255, 0.12),
+      transparent 55%
+    ),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 10 C56 36 64 44 90 50 C64 56 56 64 50 90 C44 64 36 56 10 50 C36 44 44 36 50 10 Z' fill='%2348041a' fill-opacity='0.5'/%3E%3C/svg%3E");
+  background-size: auto, 54px 54px;
+  border: 1px solid var(--spr-line);
+  box-shadow: 0 0 0 1px rgba(60, 3, 22, 0.5),
+    0 30px 80px rgba(46, 2, 18, 0.55);
+  color: #fff5f8;
+}
+
+.month--sprite :focus-visible {
+  outline-color: var(--spr-foam);
+}
+
+/* El tercio verde de la lata: el masthead sangra hasta los bordes
+   de la tarjeta y termina en la cornisa de nieve festoneada */
+.month--sprite .masthead {
+  position: relative;
+  margin: calc(var(--spr-pad) * -1) calc(var(--spr-pad) * -1) var(--sp-8);
+  padding: var(--spr-pad) var(--spr-pad) calc(var(--sp-7) + 14px);
+  background: linear-gradient(
+    158deg,
+    var(--spr-green-hi) 0%,
+    var(--spr-green) 46%,
+    var(--spr-green-lo) 100%
+  );
+}
+
+/* Nieve en dientes que cuelga del borde verde */
+.month--sprite .masthead::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 18px;
+  background: conic-gradient(
+      from 131deg at 50% 0%,
+      var(--spr-foam) 0 98deg,
+      transparent 98.5deg
+    )
+    50% 0 / 42px 18px repeat-x;
+}
+
+/* TRACK en Bebas condensada, como el "LIMITED EDITION" de la lata */
+.month--sprite .masthead__num {
+  position: relative;
+  display: inline-grid;
+  justify-items: start;
+  padding: 0;
+  font-family: "Baloo 2", var(--font-body);
+  font-weight: 800;
+  font-size: clamp(4.2rem, 2.6rem + 7vw, 7rem);
+  line-height: 0.95;
+  color: var(--spr-foam);
+  text-shadow: 0 4px 0 rgba(4, 62, 28, 0.4);
+}
+
+.month--sprite .masthead__num::before {
+  content: "TRACK";
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1.05rem;
+  letter-spacing: 0.52em;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: var(--sp-2);
+}
+
+/* Título como wordmark de soda: redondo, pesado, con la leve
+   inclinación del logo de Sprite */
+.month--sprite .masthead__title {
+  font-family: "Baloo 2", var(--font-body);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 1.4rem + 3.4vw, 3.4rem);
+  line-height: 1.02;
+  color: var(--spr-foam);
+  text-shadow: 0 3px 0 rgba(4, 62, 28, 0.35);
+  transform: skewX(-4deg);
+}
+
+.month--sprite .masthead__date {
+  font-family: "Nunito", var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.month--sprite .masthead__sep {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.month--sprite .masthead__place {
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  padding: 3px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: var(--spr-foam);
+}
+
+.month--sprite .masthead__mark {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* La placa de la canción como el rótulo de la lata: Bebas en
+   versalitas sobre vidrio blanco */
+.month--sprite .masthead__song {
+  display: inline-block;
+  margin-top: var(--sp-4);
+  padding: 6px 14px;
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1.05rem;
+  letter-spacing: 0.2em;
+  color: var(--spr-foam);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transform: skewX(-3deg);
+}
+
+/* La regla desaparece: la cornisa nevada ya hace de división */
+.month--sprite .month__rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.55),
+    rgba(255, 255, 255, 0.08) 70%,
+    transparent
+  );
+}
+
+/* Reproductor sobre el verde: vinilo oscuro, etiqueta cranberry,
+   cromado blanco espumoso */
+.month--sprite .player__toggle {
+  color: #fff;
+  border-color: var(--spr-line);
+}
+
+.month--sprite .player__vinyl {
+  width: clamp(150px, 15vw, 190px);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.month--sprite .player__cover {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 10px 34px rgba(4, 50, 24, 0.5);
+}
+
+.month--sprite .player__disc {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.month--sprite .player__label {
+  background-color: var(--spr-cran);
+}
+
+.month--sprite .player__hint {
+  border: 1px solid var(--spr-mint);
+  color: var(--spr-mint);
+}
+
+@media (hover: hover) {
+  .month--sprite .player__toggle:not(:disabled):hover {
+    color: #fff;
+    border-color: var(--spr-foam);
+    box-shadow: 0 0 16px -2px rgba(255, 255, 255, 0.6);
+  }
+
+  .month--sprite .player__vinyl:hover .player__disc {
+    animation: vinyl-spin 3.4s linear infinite;
+  }
+}
+
+.month--sprite .player__title {
+  font-family: "Baloo 2", var(--font-body);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.month--sprite .player__artist {
+  font-family: "Nunito", var(--font-body);
+  font-weight: 600;
+  color: var(--spr-mint);
+}
+
+.month--sprite .player__vu span {
+  background-color: var(--spr-mint);
+}
+
+.month--sprite .player__status {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Carta — etiqueta de la lata sobre cranberry: panel translúcido,
+   rótulo SIDE D en Bebas, cuerpo en Nunito redonda */
+.month--sprite .letter {
+  max-width: none;
+  padding: clamp(var(--sp-5), 3.5vw, var(--sp-8));
+  background-color: rgba(72, 4, 26, 0.5);
+  border: 1px solid var(--spr-line);
+  border-top: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 0 50px rgba(46, 2, 18, 0.4);
+}
+
+.month--sprite .letter::before {
+  content: "SIDE D";
+  display: block;
+  margin-bottom: var(--sp-5);
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1.15rem;
+  letter-spacing: 0.42em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.month--sprite .letter__mark {
+  color: var(--spr-pink);
+}
+
+.month--sprite .letter__body {
+  font-family: "Nunito", var(--font-body);
+  font-weight: 400;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: #fff1f5;
+}
+
+.month--sprite .letter__more {
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.22em;
+  color: var(--spr-pink);
+  border-bottom-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (hover: hover) {
+  .month--sprite .letter__more:hover {
+    color: var(--spr-foam);
+    border-color: var(--spr-foam);
+  }
+}
+
+/* Galería — copias con veladura cranberry helada que revelan
+   color al hover/scroll completo */
+.month--sprite .gallery {
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.month--sprite .photo__img {
+  border: 1px solid var(--spr-line);
+  border-radius: 0;
+  filter: saturate(0.55) brightness(0.82) contrast(1.05) sepia(0.4)
+    hue-rotate(295deg);
+  transition: filter 0.5s var(--ease), transform var(--t-mid) var(--ease),
+    box-shadow 0.5s var(--ease);
+}
+
+@media (hover: hover) {
+  .month--sprite .photo__btn:hover .photo__img {
+    filter: none;
+    transform: scale(1.025);
+    box-shadow: 0 0 34px -8px rgba(255, 120, 170, 0.6);
+  }
+}
+
+@media (hover: none) {
+  .month--sprite .photo--lit .photo__img {
+    filter: none;
+    box-shadow: 0 0 34px -8px rgba(255, 120, 170, 0.6);
+  }
+}
+
+.month--sprite .photo__cap {
+  font-family: "Nunito", var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-micro);
+  color: var(--spr-pink);
+}
+
+.month--sprite .gallery__count {
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.24em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.month--sprite .gallery__empty {
+  font-family: "Nunito", var(--font-body);
+  font-size: 1rem;
+  color: var(--spr-pink);
+}
+
+/* Pie de capítulo y navegación en Bebas blanca */
+.month--sprite .chapter__foot {
+  border-top: 1px solid var(--spr-line);
+}
+
+.month--sprite .ghostbtn {
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  color: var(--spr-pink);
+}
+
+.month--sprite .ghostbtn:disabled {
+  color: rgba(194, 104, 142, 0.5);
+}
+
+@media (hover: hover) {
+  .month--sprite .ghostbtn:not(:disabled):hover {
+    color: var(--spr-foam);
+  }
+}
+
+/* Estado bloqueado dentro del tema */
+.month--sprite .locked__cd {
+  border-left-color: var(--spr-line);
+}
+
+.month--sprite .cd__num {
+  color: var(--spr-foam);
+}
+
+.month--sprite .cd__key {
+  color: var(--spr-pink-dim);
+}
+
+/* Lightbox a juego: scrim cranberry profundo, marco de hielo */
+.lightbox--sprite .lightbox__scrim {
+  background-color: rgba(46, 2, 18, 0.95);
+}
+
+.lightbox--sprite .lightbox__img {
+  border: 1px solid var(--spr-line);
+  border-radius: 0;
+  background-color: var(--spr-cran-lo);
+  box-shadow: 0 0 60px -10px rgba(255, 120, 170, 0.4);
+}
+
+.lightbox--sprite .lightbox__caption {
+  font-family: "Bebas Neue", var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffd9e6;
+}
+
+/* Marco global cranberry mientras el capítulo está abierto */
+body[data-theme="sprite"] {
+  background-color: #7a0a30;
+}
+
+body[data-theme="sprite"] :focus-visible {
+  outline-color: #fff;
+}
+
+body[data-theme="sprite"] .site {
+  background-color: rgba(88, 5, 32, 0.9);
+  border-bottom-color: rgba(255, 255, 255, 0.22);
+}
+
+body[data-theme="sprite"] .brand,
+body[data-theme="sprite"] .brand__name {
+  color: #fff;
+}
+
+body[data-theme="sprite"] .brand__name {
+  font-family: "Baloo 2", var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+}
+
+body[data-theme="sprite"] .brand__mark {
+  color: var(--spr-mint, #b9ffdd);
+}
+
+body[data-theme="sprite"] .site__readout {
+  color: #ffb9d2;
+}
+
+body[data-theme="sprite"] .chip {
+  color: #e59ab8;
+}
+
+body[data-theme="sprite"] .chip__num {
+  color: #c2688e;
+}
+
+body[data-theme="sprite"] .chip[aria-current="true"] {
+  color: #fff;
+  border-bottom-color: #b9ffdd;
+}
+
+body[data-theme="sprite"] .chip[aria-current="true"] .chip__num {
+  color: #b9ffdd;
+}
+
+body[data-theme="sprite"] .chip[aria-disabled="true"],
+body[data-theme="sprite"] .chip--locked .chip__num,
+body[data-theme="sprite"] .chip--locked .chip__label {
+  color: #7e2f4d;
+}
+
+@media (hover: hover) {
+  body[data-theme="sprite"] .chip:not([aria-disabled="true"]):hover {
+    color: #ffd9e6;
+  }
+
+  body[data-theme="sprite"] .chip:not([aria-disabled="true"]):hover .chip__num {
+    color: #fff;
+  }
+}
+
+body[data-theme="sprite"] .railnav {
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffb9d2;
+}
+
+@media (hover: hover) {
+  body[data-theme="sprite"] .railnav:not(:disabled):hover {
+    color: #fff;
+    border-color: #fff;
+  }
+}
+
+body[data-theme="sprite"] .foot {
+  border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+body[data-theme="sprite"] .foot__line {
+  color: #ffd9e6;
+}
+
+body[data-theme="sprite"] .foot__hint {
+  color: #a04a6a;
+}
+
+/* Sprite en móvil: masthead apilado sobre el verde, vinilo grande
+   centrado, título contenido */
+@media (max-width: 767px) {
+  .month--sprite .masthead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-6);
+  }
+
+  .month--sprite .masthead__side {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: var(--sp-5);
+    width: 100%;
+  }
+
+  .month--sprite .masthead__num {
+    justify-self: start;
+  }
+
+  .month--sprite .masthead__title {
+    font-size: clamp(1.9rem, 1.3rem + 3vw, 2.6rem);
+    max-width: 18ch;
+  }
+
+  .month--sprite .masthead__song {
+    padding: 5px 10px;
+    font-size: 0.95rem;
+    letter-spacing: 0.14em;
+  }
+
+  .month--sprite .masthead__side .player {
+    align-items: center;
+  }
+
+  .month--sprite .player__vinyl {
+    width: clamp(160px, 52vw, 210px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 767px) {
+  .month--sprite .player:not(.is-playing) .player__disc {
+    animation: vinyl-nudge 3s var(--ease) infinite;
+  }
+}
+
+@media (max-width: 479px) {
+  .month--sprite {
+    --spr-pad: var(--sp-5);
   }
 }
 
