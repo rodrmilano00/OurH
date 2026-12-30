@@ -259,41 +259,24 @@ Tú me transmites todo lo que engloba la canción, desde el dinamismo hasta el r
         cover: 'assets/covers/sprite-cranberry.png',
         src: 'audio/sprite-cranberry.mp3',
       },
-      letter: `Se juntaron tres semanas de trabajo, la mudanza a medias y un cumpleaños que acabamos celebrando dos días tarde, en un bar, con la misma gente. No se rompió nada, pero estábamos demasiado ocupados para notar cómo se fue el mes.
+      letter: `Dicen que diciembre es "the thirstiest time of the year", y este año sí que lo fue. En medio de las vacaciones y la distancia, las ganas de verte se sintieron el doble. Pero qué increíble cómo, aun estando lejos, este mes terminamos estando más cerca que nunca.
 
-La foto del final es del domingo en que por fin paramos. La elegí como cierre porque me hizo reírme de todo lo anterior.`,
-      photos: [
-        {
-          src: 'assets/photos/photo-04.svg',
-          alt: 'Marcador de la primera foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'Cajas por todas partes',
-        },
-        {
-          src: 'assets/photos/photo-05.svg',
-          alt: 'Marcador de la segunda foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'El cumpleaños, dos días tarde',
-        },
-        {
-          src: 'assets/photos/photo-01.svg',
-          alt: 'Marcador de la tercera foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 3',
-        },
-        {
-          src: 'assets/photos/photo-02.svg',
-          alt: 'Marcador de la cuarta foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 4',
-        },
-        {
-          src: 'assets/photos/photo-06.svg',
-          alt: 'Marcador de la quinta foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 5',
-        },
-        {
-          src: 'assets/photos/photo-07.svg',
-          alt: 'Marcador de la sexta foto del mes 4, pendiente de sustituir por vuestra imagen.',
-          caption: 'Foto 6',
-        },
-      ],
+La verdad, por más tonta que esté la canción, es la nostalgia que me transmite lo que la hace especial, ya que para mí estas fechas son especiales y les tengo mucho cariño. Me da mucho gusto poder haber pasado esta Navidad a tu lado; ya te he dicho que es mi época favorita del año y hasta con el countdown que te hacía diariamente bastó para transmitírtelo.
+
+En esta ocasión acomodaremos los regalos de Navidad y del mes en uno solo, que a su vez será dividido en dos partes. La primera consiste en esta carta, que lowkey es corta, ya que la mayoría de las palabras te las dije anoche en llamada jaja lol. Sin embargo, no está de más agradecerte todo lo que has hecho por mí durante este mes; a pesar de la distancia, te sentí cerca y dentro de mi corazón siempre.
+
+Gracias por este año, por convertirte en mi presente y por estar conmigo todos los días.
+Gracias por el año que viene también, que juntos lo viviremos al máximo.
+Gracias por los años que vienen y por convertirte en mi futuro.
+
+Espero que disfrutes esta primera parte; la que viene es the most hyped up shit christmas cranberry sprite ever. Te amo, mi cielooo.`,
+      // Este mes lleva un solo video en loop en vez de la grilla de fotos.
+      video: {
+        src: 'assets/mes-04-video.mp4',
+        alt: 'Video del mes 4.',
+        caption: 'the thirstiest time of the year',
+      },
+      photos: [],
     },
 
     {

@@ -1256,6 +1256,18 @@ code {
   min-width: 0;
 }
 
+/* Mes que trae un solo video en vez de la grilla de fotos:
+   ocupa todo el ancho como pieza única */
+.photo--video {
+  grid-column: 1 / -1;
+}
+
+.photo--video .photo__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .photo__btn {
   display: block;
   width: 100%;
@@ -4126,6 +4138,15 @@ body[data-theme="azul"] .foot__hint {
 
 @media (hover: none) {
   .month--sprite .photo--lit .photo__img {
+    filter: none;
+    box-shadow: 0 0 34px -8px rgba(255, 120, 170, 0.6);
+  }
+}
+
+/* El video no va dentro de un botón: la veladura se quita al
+   hover directo sobre la figura */
+@media (hover: hover) {
+  .month--sprite .photo--video:hover .photo__img {
     filter: none;
     box-shadow: 0 0 34px -8px rgba(255, 120, 170, 0.6);
   }

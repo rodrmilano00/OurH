@@ -30,6 +30,7 @@ export const MONTHS = (DATA_OK ? SCRAPBOOK.months : [])
       reveal: m.reveal || null,
       manualLock: Boolean(m.locked),
       photos: Array.isArray(m.photos) ? m.photos : [],
+      video: m.video || null,
       date,
       dateLabel: longDate(date, LOCALE),
       unlockAt: startOfDay(date),

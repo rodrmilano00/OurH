@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 export default function Gallery({ month, fill, onOpenPhoto }) {
   const count = month.photos.length;
   const gridRef = useRef(null);
+  const videoRef = useRef(null);
 
   /* En táctil no hay hover: la foto se enciende solo cuando el usuario
      la tiene entera en pantalla (threshold 1), no al asomar */
@@ -26,7 +27,24 @@ export default function Gallery({ month, fill, onOpenPhoto }) {
   return (
     <section className="gallery" aria-label="Fotos de este mes">
       <div className="gallery__grid" ref={gridRef}>
-        {!count ? (
+        {month.video ? (
+          <figure className="photo photo--video">
+            <video
+              ref={videoRef}
+              className="photo__img"
+              src={month.video.src}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label={fill(month.video.alt || "Video del mes", month)}
+            />
+            <figcaption className="photo__cap">
+              {fill(month.video.caption || "", month)}
+            </figcaption>
+          </figure>
+        ) : !count ? (
           <p className="gallery__empty">
             Este mes todavía no tiene fotos. Cuando lleguen, aparecerán aquí
             con su leyenda.
@@ -63,7 +81,7 @@ export default function Gallery({ month, fill, onOpenPhoto }) {
         )}
       </div>
       <p className="gallery__count mono">
-        {count} {count === 1 ? "foto" : "fotos"}
+        {month.video ? "1 video" : `${count} ${count === 1 ? "foto" : "fotos"}`}
       </p>
     </section>
   );
