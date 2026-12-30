@@ -6,6 +6,7 @@ import Gallery from "./Gallery.jsx";
 import Countdown from "./Countdown.jsx";
 import Smoke from "./Smoke.jsx";
 import Field from "./Field.jsx";
+import Snow from "./Snow.jsx";
 import { IconArrowLeft, IconArrowRight } from "./icons.jsx";
 
 export default function MonthView({
@@ -82,6 +83,9 @@ export default function MonthView({
       {viewTheme === "bocanada" && <Smoke reduceMotion={reduceMotion} />}
       {viewTheme === "azul" && !hidden && (
         <Field reduceMotion={reduceMotion} />
+      )}
+      {viewTheme === "sprite" && !hidden && (
+        <Snow reduceMotion={reduceMotion} />
       )}
       <div className="wrap">
         <article
